@@ -9,7 +9,7 @@
     "analyze": "nuxt build --analyze"
   },
   "devDependencies": {
-    "@nuxt/devtools": "4.2.2",
+    "@nuxt/devtools": "4.3.0",
     "@nuxt/eslint": "1.17.0",
     "@nuxt/icon": "2.6.4",
     "@nuxtjs/html-validator": "2.1.0",
